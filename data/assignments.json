@@ -1,0 +1,23 @@
+{
+    "1": {
+        "title": "Python Basics Assignment",
+        "description": "Complete the following Python exercises",
+        "course_id": 1,
+        "module_id": 0,
+        "due_date": "2024-12-31",
+        "max_marks": 100,
+        "questions": [
+            {
+                "question": "What is Python?",
+                "type": "short_answer",
+                "marks": 10
+            },
+            {
+                "question": "Write a Python program to print 'Hello World'",
+                "type": "code",
+                "marks": 20
+            }
+        ],
+        "submissions": {}
+    }
+}

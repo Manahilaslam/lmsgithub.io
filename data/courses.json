@@ -1,0 +1,120 @@
+{
+    "1": {
+        "title": "Complete Python Bootcamp",
+        "category": "Programming",
+        "instructor": "instructor1",
+        "description": "Master Python programming from basics to advanced",
+        "duration": "12 weeks",
+        "level": "Beginner",
+        "price": 0,
+        "status": "approved",
+        "modules": [
+            {
+                "title": "Introduction to Python",
+                "content": [
+                    {
+                        "type": "video",
+                        "title": "Welcome to Python",
+                        "url": "https://www.youtube.com/watch?v=kqtD5dpn9C8",
+                        "duration": "15 min"
+                    },
+                    {
+                        "type": "notes",
+                        "title": "Course Syllabus",
+                        "url": "https://drive.google.com/file/d/1/view?usp=sharing"
+                    },
+                    {
+                        "type": "video",
+                        "title": "Installing Python",
+                        "url": "https://www.youtube.com/watch?v=YYXdXT2l-gI",
+                        "duration": "10 min"
+                    }
+                ]
+            },
+            {
+                "title": "Python Basics",
+                "content": [
+                    {
+                        "type": "video",
+                        "title": "Python Variables",
+                        "url": "https://www.youtube.com/watch?v=khKv-8q7YmY",
+                        "duration": "20 min"
+                    },
+                    {
+                        "type": "notes",
+                        "title": "Python Cheatsheet",
+                        "url": "https://drive.google.com/file/d/2/view?usp=sharing"
+                    },
+                    {
+                        "type": "video",
+                        "title": "Control Structures",
+                        "url": "https://www.youtube.com/watch?v=ZDa-Z5JzLYM",
+                        "duration": "25 min"
+                    }
+                ]
+            }
+        ],
+        "students_enrolled": 152,
+        "rating": 4.8
+    },
+    "2": {
+        "title": "Machine Learning A-Z",
+        "category": "AI",
+        "instructor": "instructor1",
+        "description": "Learn Machine Learning with Python and TensorFlow",
+        "duration": "16 weeks",
+        "level": "Intermediate",
+        "price": 49.99,
+        "status": "approved",
+        "modules": [
+            {
+                "title": "Introduction to ML",
+                "content": [
+                    {
+                        "type": "video",
+                        "title": "What is Machine Learning?",
+                        "url": "https://www.youtube.com/watch?v=ukzFI9rgwfU",
+                        "duration": "18 min"
+                    },
+                    {
+                        "type": "notes",
+                        "title": "ML Basics",
+                        "url": "https://drive.google.com/file/d/3/view?usp=sharing"
+                    }
+                ]
+            }
+        ],
+        "students_enrolled": 90,
+        "rating": 4.9
+    },
+    "3": {
+        "title": "Web Development 2024",
+        "category": "Web Development",
+        "instructor": "instructor1",
+        "description": "Build modern websites with HTML, CSS, JavaScript",
+        "duration": "10 weeks",
+        "level": "Beginner",
+        "price": 0,
+        "status": "approved",
+        "modules": [
+            {
+                "title": "HTML Fundamentals",
+                "content": [
+                    {
+                        "type": "video",
+                        "title": "HTML Basics",
+                        "url": "https://www.youtube.com/watch?v=UB1O30fR-EE",
+                        "duration": "30 min"
+                    },
+                    {
+                        "type": "notes",
+                        "title": "HTML Guide",
+                        "url": "https://drive.google.com/file/d/4/view?usp=sharing"
+                    }
+                ]
+            }
+        ],
+        "students_enrolled": 201,
+        "rating": 4.6
+    }
+}

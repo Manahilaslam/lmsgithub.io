@@ -1,0 +1,35 @@
+{
+    "1": {
+        "title": "Python Fundamentals Test",
+        "course_id": 1,
+        "module_id": 0,
+        "passing_score": 70,
+        "max_marks": 100,
+        "questions": [
+            {
+                "question": "Which of these is not a Python data type?",
+                "type": "mcq",
+                "options": [
+                    "List",
+                    "Tuple",
+                    "Class",
+                    "Dictionary"
+                ],
+                "correct_answer": 2,
+                "marks": 10
+            },
+            {
+                "question": "What is the output of print(2 ** 3)?",
+                "type": "mcq",
+                "options": [
+                    "6",
+                    "8",
+                    "9",
+                    "5"
+                ],
+                "correct_answer": 1,
+                "marks": 10
+            }
+        ]
+    }
+}

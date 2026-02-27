@@ -1,0 +1,131 @@
+{
+  "admin": {
+    "password": "admin123",
+    "role": "admin",
+    "email": "admin@lms.com",
+    "full_name": "Admin User",
+    "created_date": "2024-01-01"
+  },
+  "instructor1": {
+    "password": "inst123",
+    "role": "instructor",
+    "email": "john.instructor@lms.com",
+    "full_name": "John Instructor",
+    "expertise": [
+      "AI",
+      "Python",
+      "Data Science"
+    ],
+    "courses": [
+      1,
+      2,
+      3
+    ],
+    "created_date": "2024-01-01"
+  },
+  "student1": {
+    "password": "stu123",
+    "role": "student",
+    "email": "alice.student@lms.com",
+    "full_name": "Alice Student",
+    "interest": "AI,Programming",
+    "enrolled": [
+      1,
+      "1",
+      "2",
+      "3"
+    ],
+    "progress": {
+      "1": 66.66666666666666,
+      "2": 100,
+      "3": 0
+    },
+    "completed": [],
+    "certificates": [],
+    "created_date": "2024-01-01",
+    "watched_videos": {
+      "1": [
+        "1_1_0",
+        "1_1_2",
+        "1_2_0",
+        "1_2_2"
+      ]
+    }
+  },
+  "manahil": {
+    "password": "123",
+    "full_name": "manahil",
+    "email": "manahil123@gmail.com",
+    "role": "student",
+    "created_date": "2026-01-31",
+    "interest": "AI,Programming",
+    "enrolled": [
+      1,
+      "1"
+    ],
+    "progress": {
+      "1": 0
+    },
+    "completed": [],
+    "certificates": []
+  },
+  "manahilaslam": {
+    "password": "1234",
+    "full_name": "manahilaslam",
+    "email": "manahilaslam123@gmail.com",
+    "role": "student",
+    "created_date": "2026-01-31",
+    "interest": "AI,Programming",
+    "enrolled": [
+      1,
+      3,
+      2
+    ],
+    "progress": {
+      "1": 0,
+      "3": 0,
+      "2": 100
+    },
+    "completed": [
+      2
+    ],
+    "certificates": [
+      {
+        "certificate_id": "CERT-002-MANAHILASLAM",
+        "student_name": "manahilaslam",
+        "course_title": "Machine Learning A-Z",
+        "issue_date": "2026-01-31",
+        "completion_date": "January 31, 2026"
+      }
+    ]
+  },
+  "rubina": {
+    "password": "12345",
+    "full_name": "rubina",
+    "email": "rubina13@gmail.com",
+    "role": "instructor",
+    "created_date": "2026-02-01",
+    "expertise": [
+      "General"
+    ],
+    "courses": []
+  },
+  "areba": {
+    "password": "123456",
+    "full_name": "areba",
+    "email": "123@gmail.com",
+    "role": "student",
+    "created_date": "2026-02-09",
+    "interest": "AI,Programming",
+    "enrolled": [],
+    "progress": {},
+    "completed": [],
+    "certificates": []
+  },
+  "": {
+    "password": "",
+    "role": "student",
+    "progress": {},
+    "completed": []
+  }
+}
